@@ -1,23 +1,9 @@
 # Portafolio · Dayana Pañitrur
 
-Portafolio web de Dayana Pañitrur, diseñadora con mención industrial que hoy expande su práctica hacia el diseño de interacción digital. Un azul eléctrico que se rompe en píxeles para dejar ver la naturaleza.
+Soy diseñadora con mención industrial, con interés en el área de interacción digital.
 
-**🌐 Ver el sitio:** https://dayanapanitrur.github.io/examen-portafolio/<br>
-**📁 Repositorio:** https://github.com/dayanapanitrur/examen-portafolio
-
-![Fondo de la portada: el cursor revela la foto en píxeles](img/readme/fondo-cursor.jpg)
-
----
-
-## Datos del examen
-
-**Proyecto por:** Dayana Pañitrur
-
-**Curso:** Dispositivos periféricos y plataformas para la interacción
-
-**Impartido por:** Felipe Roa y Santiago Gaete
-
----
+Accede aquí al sitio:
+> https://dayanapanitrur.github.io/portafolio/
 
 ## Índice
 
